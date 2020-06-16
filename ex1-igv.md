@@ -30,23 +30,32 @@ Input reads
 
 ## IGVのインストール
 
-## IGVでの描画
+開発者HPからダウンロード。
 
-1. PCにIGVをインストールして起動を確認。
+* http://software.broadinstitute.org/software/igv/download -- download page
 
-2. 左上のrefrence指定ボックス右の下矢印をクリックし、More > A.thaliana(TAIR10)を選択
+自分のマシンに合わせて、IGV Mac Appもしくは、 IGV for Windows を選択。インストーラーの指示に従ってインストール。
+
+## TAIR10のゲノムデータをロード。
+
+1. IGVを起動。
+
+2. リファレンスゲノムのロード：左上のrefrence指定ボックス右の下矢印をクリックし、More > A.thaliana(TAIR10)を選択
 
 ![](https://github.com/kyamaguc-nibb/200601_1/blob/master/WA000236.BMP)
 
+## RNA-seqデータの可視化
 
 3. File > Load from File ... で作製した.sort.bamを読み込む
 適当にズームアップする。
 
-　View > PreferencesのalignmetsタブのVisibility range threshold(kb)を上げると広いlocusの描画が可能。
+ここではsplice variantが知られている、splicing factor SRP34(AT1G02840)のgene locusを見てみる。
 
-PCのメモリー量や処理速度に応じて増やすと良い
+Tips
+> View > PreferencesのalignmetsタブのVisibility range threshold(kb)を上げると広い領域でアライメントの描画が可能。
 
-また例えばwindows版の場合、起動時のbatファイル(igv.bat)でjavaのヒープメモリー最大値を設定できる(-Xmx 16gとすれば16g割り当て)。メモリー不足の警告が出てメモリーの余裕があるなら、ここを増やす。
+Tips
+データ量が大きくなると、メモリー不足の警告が出ることがある。その場合はメモリの割り当てを増やすと良い。Windows版の場合、起動時のbatファイル(igv.bat)でjavaのヒープメモリー最大値を設定できる(-Xmx 16gとすれば16g割り当て)。Mac版の場合は、IGV_2.7.2.app/Contents/MacOS/IGV　にjavaの起動オプションが記載してある。
 
 ## Sashimi-Plot
 
