@@ -49,13 +49,11 @@ Input reads
 3. File > Load from File ... で作製した.sort.bamを読み込む
 適当にズームアップする。
 
-ここではsplice variantが知られている、splicing factor SRP34(AT1G02840)のgene locusを見てみる。
+ここではsplice variantが知られている、splicing factor SRP34(AT1G02840)のgene locusを見てみる。tool barのsearch boxにAT1G02840と入力してリターンすると、そのローカスが表示される。
 
-Tips
-> View > PreferencesのalignmetsタブのVisibility range threshold(kb)を上げると広い領域でアライメントの描画が可能。
+![](https://github.com/kyamaguc-nibb/200601_1/blob/master/WA000237.BMP)
 
-Tips
-データ量が大きくなると、メモリー不足の警告が出ることがある。その場合はメモリの割り当てを増やすと良い。Windows版の場合、起動時のbatファイル(igv.bat)でjavaのヒープメモリー最大値を設定できる(-Xmx 16gとすれば16g割り当て)。Mac版の場合は、IGV_2.7.2.app/Contents/MacOS/IGV　にjavaの起動オプションが記載してある。
+alignmentトラックの他に、自動で計算される、coverageトラックやjunctionトラックも確認しよう。表示されていない場合は、右クリックでpop-upするメニューで表示させる。
 
 ## Sashimi-Plot
 
@@ -63,20 +61,17 @@ Sashimi-Plotを描画してみる。
 
 https://software.broadinstitute.org/software/igv/Sashimi
 
-Sashimi-Plotはゲノム座標とgtf情報に沿ったアライメントデータから、複数のサンプルのスプライスジャンクションを視覚化できる。
-サンプルごとのスプライスバリアントの可視化に適する。
+Sashimi-Plotはゲノム座標とgtf情報に沿ったアライメントデータから、複数のサンプルのスプライスジャンクションを視覚化できる。サンプルごとのスプライスバリアントの可視化に適している
 
 ここではsplice variantが知られている、splicing factor SRP34(AT1G02840)のgene locusのSashimi-Plotを見てみる。
 
-1.tool barのsearch boxにAT1G02840と入力してリターンすると、そのローカスが表示される。
 
 ![](https://github.com/kyamaguc-nibb/200601_1/blob/master/WA000237.BMP)
 
 
-2.junction trackを右クリックし、ポップアップからSashimi-Plotを選択する。
+junction trackを右クリックし、ポップアップからSashimi-Plotを選択する。
 
 ![](https://github.com/kyamaguc-nibb/200601_1/blob/master/WA000238.BMP)
-
 
 エキソン連結数などが表示された結果が得られることを確認。
 
@@ -85,3 +80,8 @@ Sashimi-Plotはゲノム座標とgtf情報に沿ったアライメントデー�
 
 今回のデータはデータ量不足で結果が不明瞭だが、gtf情報にないエキソンが存在していることを伺わせる結果となっているだろう。
 
+Tips
+> View > PreferencesのalignmetsタブのVisibility range threshold(kb)を上げると広い領域でアライメントの描画が可能。
+
+Tips
+データ量が大きくなると、メモリー不足の警告が出ることがある。その場合はメモリの割り当てを増やすと良い。Windows版の場合、起動時のbatファイル(igv.bat)でjavaのヒープメモリー最大値を設定できる(-Xmx 16gとすれば16g割り当て)。Mac版の場合は、IGV_2.7.2.app/Contents/MacOS/IGV　にjavaの起動オプションが記載してある。
