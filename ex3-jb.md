@@ -104,3 +104,19 @@ trackList.jsonを以下のように書き換える。fmtDetailValue_Name...　�
 > 	 ]
 ```
 
+遺伝子名でGooge検索の機能を実装する。
+
+[trackList.json] (v2 > v3)
+
+```diff
+36c36,42
+<               }
+---
+>               },
+>              {
+>                  "label": "Google: {name}",
+>                  "iconClass": "dijitIconSearch",
+>                  "action": "newWindow",
+>                  "url": "https://www.google.com/search?q={name}+Buchnera"
+>              }
+```
