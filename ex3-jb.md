@@ -87,3 +87,20 @@ trackList.jsonを以下のように書き換える。fmtDetailValue_Name...　�
 
 右クリックでKEGGのデータベースにジャンプできるようにする。
 
+[trackList.json] (v1 => v2)
+
+```diff
+29c29,37
+< 	 "fmtDetailValue_Name": "function(name) { return '<a href=\"http://www.ncbi.nlm.nih.gov/protein/'+name+'\">'+name+'</a>'; }"
+---
+> 	 "fmtDetailValue_Name": "function(name) { return '<a href=\"http://www.ncbi.nlm.nih.gov/protein/'+name+'\">'+name+'</a>'; }",
+> 	 "menuTemplate": [
+>               {
+> 		  "label": "KEGG: {name}",
+> 		  "iconClass": "dijitIconDatabase",
+> 		  "action": "newWindow",
+> 		  "url": "https://www.genome.jp/dbget-bin/www_bget?buc:{name}"
+>               }
+> 	 ]
+```
+
