@@ -73,4 +73,17 @@ $ bin/generate-names.pl -v
 trackの設定は、data/trackList.json にJSONフォーマットで管理されている。このファイルを編集することで柔軟に設定を変えたり、機能を追加することができる。
 
 ### 遺伝子IDからNCBIのページに飛べるようにする。
+trackList.jsonを以下のように書き換える。fmtDetailValue_Name...　の挿入
+
+[trackList.json] (v0 => v1)
+
+```diff
+<          "urlTemplate" : "tracks/NCBI_Annot/{refseq}/trackData.json"
+---
+>          "urlTemplate" : "tracks/NCBI_Annot/{refseq}/trackData.json",
+> 	 "fmtDetailValue_Name": "function(name) { return '<a href=\"http://www.ncbi.nlm.nih.gov/protein/'+name+'\">'+name+'</a>'; }"
+```
+### 右クリックのサブメニューから外部サイトへ飛べるようにする。
+
+右クリックでKEGGのデータベースにジャンプできるようにする。
 
