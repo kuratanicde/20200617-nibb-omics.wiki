@@ -33,3 +33,29 @@ $ ruby webserver.rb
 ```
 お好みのウェブブラウザで http://[IP_address]:8000 へアクセス。
 
+## Build reference genome 
+
+NCBI Genomes からBuchnera aphidicola のリファレンスゲノムデータを取得する。そのデータを使ってJBrowseでリファレンスゲノムを構築する。
+
+  * Buchnera aphidicola APS strain genome assembly accession#: GCF_000009605.1
+  * NCBI Genomes DB: https://www.ncbi.nlm.nih.gov/genome/170
+
+上記　https://www.ncbi.nlm.nih.gov/genome/170　にアクセスし、最上部の四角で囲われたリファレンス情報の中から、genomeとGFFを取得する。
+
+* GCF_000009605.1_ASM960v1_genomic.gff (genome annotation in GFF3 format)
+* GCF_000009605.1_ASM960v1_genomic.fna (genome seq in FASTA format)  
+
+Build reference genome sequence
+
+jb1 ディレクトリ直下で、
+
+```
+$ cd jb1
+$ bin/prepare-refseqs.pl --fasta ../GCF_000009605.1_ASM960v1_genomic.fna
+```
+ウェブサーバを起動し、ウェブブラウザでアクセスして確認。
+
+次に、アノテーションgffデータをインポート。
+```
+$ bin/flatfile-to-json.pl --gff ../GCF_000009605.1_ASM960v1_genomic.gff --trackLabel NCBI_Annot --trackType CanvasFeatures
+```
