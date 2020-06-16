@@ -77,8 +77,7 @@ junction trackを右クリックし、ポップアップからSashimi-Plotを選
 
 ![](https://github.com/kyamaguc-nibb/200601_1/blob/master/WA000240.BMP)
 
-
-今回のデータはデータ量不足で結果が不明瞭だが、gtf情報にないエキソンが存在していることを伺わせる結果となっているだろう。
+イントロン-エクソンの関係が一目瞭然である。それだけでなく、（今回のデータだけではデータ量不足で確定的なことは言えないが）TAIR10にアノテーションされていないエキソンが存在してそうなこともわかる。
 
 Tips
 > View > PreferencesのalignmetsタブのVisibility range threshold(kb)を上げると広い領域でアライメントの描画が可能。
