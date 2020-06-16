@@ -17,3 +17,4 @@ by Shuji Shigenobu
 Working
 
 * [[ex1-igv]]  
+* [[ex2-igv]]
