@@ -7,21 +7,24 @@ IGVに用意されていないゲノムは、リファレンスゲノムの構�
 課題
 
 1. Buchnera aphidicola (Tokyo strain) のゲノムシーケンスとアノテーションをIGVにインポートする。
-2. GC含量のplotをIGVで可視化する。
-3. Buchnera aphidicolaのApL(札幌系統)とLSR(ニューヨーク州系統)のリシーケンスのマッピングデータをロードしてSNPを可視化する。
-
+2. Buchnera aphidicolaのApL(札幌系統)とLSR(ニューヨーク州系統)のリシーケンスのマッピングデータをロードしてSNPを可視化する。
+3. GC含量のplotをIGVで可視化する。
 
 ## Data
 
-Reference genomes
-
 (ファイルは、*****　にある)
 
-* 2D2L_rep1.sorted.bam
-* 2D2L_rep1.sorted.bam.bai
-* 2D_rep1.sorted.bam
-* 2D_rep1.sorted.bam.bai
+Reference genome
 
+* buc.genome.fasta
+* buc.gtf
+
+NGS data
+
+* illumina_ex_B2_Read_bowtie2.mate.sort.bam
+* illumina_ex_B2_Read_bowtie2.mate.sort.bam.bai
+* illumina_ex_B4_Read_bowtie2.mate.sort.bam
+* illumina_ex_B4_Read_bowtie2.mate.sort.bam.bai
 
 ## Software
 
