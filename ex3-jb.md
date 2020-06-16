@@ -40,7 +40,7 @@ NCBI Genomes からBuchnera aphidicola のリファレンスゲノムデータ�
   * Buchnera aphidicola APS strain genome assembly accession#: GCF_000009605.1
   * NCBI Genomes DB: https://www.ncbi.nlm.nih.gov/genome/170
 
-上記　https://www.ncbi.nlm.nih.gov/genome/170　にアクセスし、最上部の四角で囲われたリファレンス情報の中から、genomeとGFFを取得する。
+上記 (https://www.ncbi.nlm.nih.gov/genome/170) にアクセスし、最上部の四角で囲われたリファレンス情報の中から、genomeとGFFを取得する。
 
 * GCF_000009605.1_ASM960v1_genomic.gff (genome annotation in GFF3 format)
 * GCF_000009605.1_ASM960v1_genomic.fna (genome seq in FASTA format)  
@@ -59,3 +59,18 @@ $ bin/prepare-refseqs.pl --fasta ../GCF_000009605.1_ASM960v1_genomic.fna
 ```
 $ bin/flatfile-to-json.pl --gff ../GCF_000009605.1_ASM960v1_genomic.gff --trackLabel NCBI_Annot --trackType CanvasFeatures
 ```
+ウェブブラウザでアクセスして確認。
+
+次に、name, id のindexingを行う。これによって、JBrowseから名前で検索が可能になる。
+
+```
+$ bin/generate-names.pl -v
+```
+ウェブブラウザでアクセスして確認。nameやIDで検索してみる。
+
+## Customize annotation track
+
+trackの設定は、data/trackList.json にJSONフォーマットで管理されている。このファイルを編集することで柔軟に設定を変えたり、機能を追加することができる。
+
+### 遺伝子IDからNCBIのページに飛べるようにする。
+
