@@ -83,4 +83,4 @@ Tips
 > View > PreferencesのalignmetsタブのVisibility range threshold(kb)を上げると広い領域でアライメントの描画が可能。
 
 Tips
-データ量が大きくなると、メモリー不足の警告が出ることがある。その場合はメモリの割り当てを増やすと良い。Windows版の場合、起動時のbatファイル(igv.bat)でjavaのヒープメモリー最大値を設定できる(-Xmx 16gとすれば16g割り当て)。Mac版の場合は、IGV_2.7.2.app/Contents/MacOS/IGV　にjavaの起動オプションが記載してある。
+>データ量が大きくなると、メモリー不足の警告が出ることがある。その場合はメモリの割り当てを増やすと良い。Windows版の場合、起動時のbatファイル(igv.bat)でjavaのヒープメモリー最大値を設定できる(-Xmx 16gとすれば16g割り当て)。Mac版の場合は、IGV_2.7.2.app/Contents/MacOS/IGV　にjavaの起動オプションが記載してある。
