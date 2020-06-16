@@ -26,6 +26,10 @@ NGS data
 * illumina_ex_B4_Read_bowtie2.mate.sort.bam
 * illumina_ex_B4_Read_bowtie2.mate.sort.bam.bai
 
+Pre-calculated genomic data
+
+* buc_cg.wig -- %GC plot (50bp window)
+
 ## Software
 
 * (samtools)
