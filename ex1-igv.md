@@ -1,13 +1,11 @@
 # ex1
 
-この練習問題ではRNA-Seqのアライメントファイル(BAM)を、実際にIGVに読み込ませてviewingする。
-Case study 2およびIGVの解説のところでも用いた、アラビドプシス(Arabidopsis thaliana)のRNA-seqデータがある。
-ライブラリは2D sample (2days dark conditionで生育させた黄色芽生え)と2D2L sample (その後さらに2days light conditionで生育させた緑化芽生え）でそれぞれsampling duplicateを３つについて、Arabidopsis tair10をリファレンスとしてアライメントしたsorted bamファイルを用意してある。
+シロイヌナズナ　Arabidopsis thaliana のRNA-seqを題材に、IGVでトランスクリプトームデータを可視化する。
+
+RNA-seqライブラリは2D sample (2days dark conditionで生育させた黄色芽生え)と2D2L sample (その後さらに2days light conditionで生育させた緑化芽生え）の２種類。実際は、biological replicatesを３つとった実験であるが、ここでは練習のためにそれぞれの条件のライブラリから１つずつ、Illumina MiSeqでシーケンスしたデータを用意した。得られたFASTQフォーマットのシーケンスデータをArabidopsis thaliana TAIR10のリファレンスゲノムにHiSat2を使ってアライメントした。その結果はSAMフォーマットで出力された。さらに、samtoolsで、BAMフォーマットへ変換、座標でソート、インデクシングまで行った結果がここに用意してある。
 
 課題
 
-1. IGVでの描画にはbamファイルのindexが必要である。bias5上のsamtoolsを使ってindexを作成せよ。
-1. bamファイルと完成したindexを手元にダウンロードせよ (scp -r)
 1. 2D_rep1, 2D_rep2, 2D_rep3, 2D2L_rep1, 2D2L_rep2, 2D2L_rep3のbamファイルをIGVに取り込み描画せよ。
     * リファレンスとしてデフォルトで登録されているA.thaliana tair10を選択。
     * （PCメモリー等のスペックによりメモリー不足、時間がかかる場合は一部データのみで可）
@@ -17,41 +15,20 @@ Case study 2およびIGVの解説のところでも用いた、アラビドプ�
 
 Input reads
 
-(ファイルは、~/data/KY/IGV/ex15　にある)
+(ファイルは、*****　にある)
 
-* condition Dark, rep#1: 2D_rep1.sorted.bam
-* condition Dark, rep#2: 2D_rep2.sorted.bam
-* condition Dark, rep#3: 2D_rep3.sorted.bam
-* condition Light, rep#1: 2D2L_rep1.sorted.bam
-* condition Light, rep#2: 2D2L_rep2.sorted.bam
-* condition Light, rep#3: 2D2L_rep3.sorted.bam
+* 2D2L_rep1.sorted.bam
+* 2D2L_rep1.sorted.bam.bai
+* 2D_rep1.sorted.bam
+* 2D_rep1.sorted.bam.bai
+
 
 ## Software
 
-* samtools (bias5)
-* IGV (local computer)
+* (samtools)
+* IGV
 
-
-## sorted.bamファイルのindex作成
-
-bias5:~/data/KY/IGV/ex15
-
-```
-$ samtools index 2D_rep1.sorted.bam
-$ samtools index 2D_rep2.sorted.bam
-$ samtools index 2D_rep3.sorted.bam
-$ samtools index 2D2L_rep1.sorted.bam
-$ samtools index 2D2L_rep2.sorted.bam
-$ samtools index 2D2L_rep3.sorted.bam
-```
-
-## 作成したindexをex15ディレクトリごと手元のマシンにコピー
-
-On LOCAL　（少し時間がかかります）
-
-```
-scp -r courseNN@bias5.nibb.ac.jp:~/data/KY/IGV/ex15 .
-```
+## IGVのインストール
 
 ## IGVでの描画
 
