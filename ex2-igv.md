@@ -62,34 +62,44 @@ illumina read の表示を確認する。
 
 ## 数値データの可視化（wigフォーマット%GC plot）
 
+buc_cg.wig　を軽量なフォーマットに変換する。
+
+Menu: Tools -> Run igvtools
+
+* Command = toTDF
+* Input File = buc_cg.wig
+* Output FIle = buc_cg.wig.tdf
+
+buc_cg.wig.tdf を　IGV に読み込む
+
+* Menu: File > Load from file 
+
+表示形式を整える。trackを右クリックしてメニューを表示
+
+* Type of Graph -> Line Plot
+* Windowing Function -> Set Data Range
+  * min 0
+  * mid 50
+  * max 100
 
 
-## Sashimi-Plot
+## 多型の可視化
 
-Sashimi-Plotを描画してみる。
+リードのトラックは、defaultでは、多型箇所が色付きで表示される。
 
-https://software.broadinstitute.org/software/igv/Sashimi
+VCFファイルを読み込んで表示させてみよう。
 
-Sashimi-Plotはゲノム座標とgtf情報に沿ったアライメントデータから、複数のサンプルのスプライスジャンクションを視覚化できる。サンプルごとのスプライスバリアントの可視化に適している
+* Files: bowtie2_B2_var.flt.vcf, bowtie2_B4_var.flt.vcf
 
-ここではsplice variantが知られている、splicing factor SRP34(AT1G02840)のgene locusのSashimi-Plotを見てみる。
+Menu: Tools > Run igvtools
+
+* Command = Index
+* Input File = bowtie2_B*_var.flt.vcf
+
+bowtie2_B*_var.flt.vcf.idx が生成される。
+
+Menu: File > Load from File
 
 
-![](https://github.com/kyamaguc-nibb/200601_1/blob/master/WA000237.BMP)
 
 
-junction trackを右クリックし、ポップアップからSashimi-Plotを選択する。
-
-![](https://github.com/kyamaguc-nibb/200601_1/blob/master/WA000238.BMP)
-
-エキソン連結数などが表示された結果が得られることを確認。
-
-![](https://github.com/kyamaguc-nibb/200601_1/blob/master/WA000240.BMP)
-
-イントロン-エクソンの関係が一目瞭然である。それだけでなく、（今回のデータだけではデータ量不足で確定的なことは言えないが）TAIR10にアノテーションされていないエキソンが存在してそうなこともわかる。
-
-Tips
-> View > PreferencesのalignmetsタブのVisibility range threshold(kb)を上げると広い領域でアライメントの描画が可能。
-
-Tips
->データ量が大きくなると、メモリー不足の警告が出ることがある。その場合はメモリの割り当てを増やすと良い。Windows版の場合、起動時のbatファイル(igv.bat)でjavaのヒープメモリー最大値を設定できる(-Xmx 16gとすれば16g割り当て)。Mac版の場合は、IGV_2.7.2.app/Contents/MacOS/IGV　にjavaの起動オプションが記載してある。
