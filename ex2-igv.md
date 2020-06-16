@@ -37,30 +37,32 @@ Pre-calculated genomic data
 
 ## IGVのインストール
 
-開発者HPからダウンロード。
+[[ex1]] で完了してるものとする。
 
-* http://software.broadinstitute.org/software/igv/download -- download page
-
-自分のマシンに合わせて、IGV Mac Appもしくは、 IGV for Windows を選択。インストーラーの指示に従ってインストール。
-
-## TAIR10のゲノムデータをロード。
+## BuchneraゲノムリファレンスをIGVへインポート
 
 1. IGVを起動。
 
-2. リファレンスゲノムのロード：左上のrefrence指定ボックス右の下矢印をクリックし、More > A.thaliana(TAIR10)を選択
+2. リファレンスゲノムのインポート：
 
-![](https://github.com/kyamaguc-nibb/200601_1/blob/master/WA000236.BMP)
+Menu：Genomes > Create .genome File. 
 
-## RNA-seqデータの可視化
+* Unique identifier: （任意）例：Buchnera
+* Descriptive name: (任意）: Buchnera 
+* FASTA file: buc.genome.fasta のパスを指定。
+* Gene file: buc.gtf のパスを指定
 
-3. File > Load from File ... で作製した.sort.bamを読み込む
-適当にズームアップする。
+Gene track が表示されることを確認。適当にズームイン、ズームアウト、左右の移動など、操作に慣れる。
 
-ここではsplice variantが知られている、splicing factor SRP34(AT1G02840)のgene locusを見てみる。tool barのsearch boxにAT1G02840と入力してリターンすると、そのローカスが表示される。
+## リシーケンスデータの可視化
 
-![](https://github.com/kyamaguc-nibb/200601_1/blob/master/WA000237.BMP)
+Menu: File > Load from File ... で, illumina_ex_B2_Read_bowtie2.mate.sort.bam, illumina_ex_B4_Read_bowtie2.mate.sort.bam を読み込む
 
-alignmentトラックの他に、自動で計算される、coverageトラックやjunctionトラックも確認しよう。表示されていない場合は、右クリックでpop-upするメニューで表示させる。
+illumina read の表示を確認する。
+
+## 数値データの可視化（wigフォーマット%GC plot）
+
+
 
 ## Sashimi-Plot
 
