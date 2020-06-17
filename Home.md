@@ -13,11 +13,18 @@
 by Shuji Shigenobu
 
 
-***
-Working
+## Hands-on
 
-* [[ex1-igv]]  
-* [[ex2-igv]]
-* [[ex3-jb]]
+* [[ex1-igv]]: IGV 演習1
+* [[ex2-igv]]: IGV 演習2
+* [[ex3-jb]]: JBrowse 演習
+
+### Data set and scripts
+
+演習で以下のデータセットを使います。
 
 * [data.tar.gz](https://drive.google.com/file/d/1-N70-ZNENOtwtq1_Otra3oaz6AWCvH0_/view?usp=sharing)
+
+主なスクリプトは、githubに収録
+
+* https://github.com/kuratanicde/20200617-nibb-omics
