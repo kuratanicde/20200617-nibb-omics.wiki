@@ -12,7 +12,7 @@ UNIX環境。
 テスト用の簡易ウェブサーバ。ここでは、以下の短いRuby scriptを使う。
 * https://github.com/kuratanicde/20200617-nibb-omics/blob/master/webserver.rb
 
-今回、以下のAmazon AWSの仮想サーバでライブデモをやります。
+今回、以下のAmazon AWSの仮想サーバでライブデモをやります。（情報交換会後はポートを閉じます。）
 * weedle.ngs.nibb.info
   * (以下のURLで開発を進めていく　http://weedle.ngs.nibb.info:8000/ )
 
