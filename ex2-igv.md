@@ -1,8 +1,6 @@
 # ex2 
 
-IGVに用意されていないゲノムは、リファレンスゲノムの構築からやってみよう。例としてアブラムシ共生細菌Buchnera aphidicola のゲノムリシーケンスの結果を可視化する。
-
-
+IGVに用意されていないゲノムを、リファレンスゲノムの構築からやってみよう。例としてアブラムシ共生細菌Buchnera aphidicola のゲノムリシーケンスの結果を可視化する。
 
 課題
 
@@ -12,7 +10,9 @@ IGVに用意されていないゲノムは、リファレンスゲノムの構�
 
 ## Data
 
-(ファイルは、*****　にある)
+([data.tar.gz](https://drive.google.com/file/d/1-N70-ZNENOtwtq1_Otra3oaz6AWCvH0_/view?usp=sharing)をダウンロードして解凍しておいてくださいしてください）
+
+(ファイルは,　data/Buc　の下　にある)
 
 Reference genome
 
@@ -32,12 +32,11 @@ Pre-calculated genomic data
 
 ## Software
 
-* (samtools)
 * IGV
 
 ## IGVのインストール
 
-[[ex1]] で完了してるものとする。
+[[ex1_igv]] で完了してるものとする。
 
 ## BuchneraゲノムリファレンスをIGVへインポート
 
