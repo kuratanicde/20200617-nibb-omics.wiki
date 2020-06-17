@@ -37,7 +37,7 @@ web server を立ち上げ、インストールが正常に行われたかどう
 ```
 $ ruby webserver.rb
 ```
-お好みのウェブブラウザで http://[IP_address]:8000 へアクセス。
+お好みのウェブブラウザで http://[IP_address]:8000 へアクセス。(手元のコンピュータの場合、http://localhost:8000)
 
 ## Build reference genome 
 
