@@ -75,7 +75,7 @@ trackの設定は、data/trackList.json にJSONフォーマットで管理され
 ### 遺伝子IDからNCBIのページに飛べるようにする。
 trackList.jsonを以下のように書き換える。fmtDetailValue_Name...　の挿入
 
-[trackList.json] (v0 => v1)
+[trackList.json] (v0 => v1) | Full code : [trackList.v1.json](https://github.com/kuratanicde/20200617-nibb-omics/blob/master/jb_config/trackList.v1.json)
 
 ```diff
 <          "urlTemplate" : "tracks/NCBI_Annot/{refseq}/trackData.json"
@@ -87,7 +87,7 @@ trackList.jsonを以下のように書き換える。fmtDetailValue_Name...　�
 
 右クリックでKEGGのデータベースにジャンプできるようにする。
 
-[trackList.json] (v1 => v2)
+[trackList.json] (v1 => v2) | Full code : [trackList.v2.json](https://github.com/kuratanicde/20200617-nibb-omics/blob/master/jb_config/trackList.v2.json)
 
 ```diff
 29c29,37
@@ -106,7 +106,8 @@ trackList.jsonを以下のように書き換える。fmtDetailValue_Name...　�
 
 遺伝子名でGooge検索の機能を実装する。
 
-[trackList.json] (v2 > v3)
+[trackList.json] (v2 > v3)| Full code : [trackList.v3.json](https://github.com/kuratanicde/20200617-nibb-omics/blob/master/jb_config/trackList.v3.json)
+
 
 ```diff
 36c36,42
