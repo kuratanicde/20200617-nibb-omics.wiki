@@ -33,7 +33,7 @@ $ cd jb1
 $ ./setup.sh
 ```
 web server を立ち上げ、インストールが正常に行われたかどうか確認。volvoxのテストデータが表示されればOK。
-(webserver.rb は[ここ](https://github.com/kuratanicde/20200617-nibb-omics/blob/master/webserver.rb)から取得してください。)
+(webserver.rb は[ここ](https://github.com/kuratanicde/20200617-nibb-omics/blob/master/webserver.rb)から取得してください。コードをコピーペしてwebserver.rbの名前で保存)。
 
 ```
 $ ruby webserver.rb
