@@ -120,3 +120,67 @@ trackList.jsonを以下のように書き換える。fmtDetailValue_Name...　�
 >                  "url": "https://www.google.com/search?q={name}+Buchnera"
 >              }
 ```
+
+## Add tracks
+
+### BLAST検索の結果を可視化する
+
+E. coli の全遺伝子セットをBuchnera genomeに対してBLAST検索した結果をBEDフォーマットに変換し、それをjbrowseにインポートする。
+
+
+E. coli K12株のリファレンスプロテオームデータを取得する。
+
+* UniProt のウェブサイトへ。https://www.uniprot.org/
+* => Proteomes
+* escherichia coli を検索。Rマークのついている(Reference)　K12のデータを探す。
+* https://www.uniprot.org/proteomes/UP000000625
+* Download one protein sequence per gene (FASTA) のリンクをクリックしてダウンロード。(ftp://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/reference_proteomes/Bacteria/UP000000625_83333.fasta.gz)
+
+```
+$ wget ftp://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/reference_proteomes/Bacteria/UP000000625_83333.fasta.gz
+$ unzip 
+```
+
+BLAST search
+```
+$ makeblastdb -in GCF_000009605.1_ASM960v1_genomic.fna -dbtype nucl -parse_seqids
+$ tblastn -db GCF_000009605.1_ASM960v1_genomic.fna -query UP000000625_83333.fasta -outfmt 6 -evalue 1.0e-5 -max_target_seqs 1 > UP000000625.vs.GCF_000009605.tblastn.fmt6
+```
+注）-max_target_seqs 1 は推奨されないオプションだが、今回はデモのためそのまま進める。
+
+以下のフォーマットで出力される。
+[UP000000625.vs.GCF_000009605.tblastn.fmt6]
+
+```
+sp|P00350|6PGD_ECOLI	NC_002528.1	68.951	467	143	2	1	466	111628	113025	0.0	684
+sp|P00448|SODM_ECOLI	NC_002528.1	63.366	202	73	1	1	202	204463	205065	4.29e-92	289
+sp|P00452|RIR1_ECOLI	NC_002528.1	75.362	759	187	0	1	759	195489	193213	0.0	1234
+s
+...
+```
+
+カラム左から、query acc.ver, subject acc.ver, % identity, alignment length, mismatches, gap opens, q. start, q. end, s. start, s. end, evalue, bit score
+
+これをBED format に変換する。
+
+[blast6_to_bed6.rb](https://github.com/kuratanicde/20200617-nibb-omics/blob/master/blast6_to_bed6.rb)
+```ruby
+inputf = ARGV[0]
+
+File.open(inputf).each do |l|
+  a = l.chomp.split(/\t/)
+  query = a[0]
+  target = a[1]
+  from = a[8].to_i
+  to = a[9].to_i
+  score = a[11].to_f
+
+  left, right = [from, to].sort
+  left = left - 1 # 0-based coordinate
+  strand = ( from < to ? "+" : "-")
+
+  [query, target, left, right, strand]
+
+  puts [target, left, right, query, score, strand].join("\t")
+end
+```
