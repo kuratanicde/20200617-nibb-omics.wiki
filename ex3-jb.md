@@ -1,5 +1,7 @@
 # Build genome browser with JBrowse
 
+Buchnera aphidicola のゲノムブラウザをJBrowseで作成してみよう。
+
 ## References
 
 * https://jbrowse.org/ – JBrowse Home
