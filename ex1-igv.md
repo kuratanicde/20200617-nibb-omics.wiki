@@ -8,6 +8,8 @@ RNA-seqライブラリは2D sample (2days dark conditionで生育させた黄色
 
 ## Data
 
+([data.tar.gz](https://drive.google.com/file/d/1-N70-ZNENOtwtq1_Otra3oaz6AWCvH0_/view?usp=sharing)をダウンロードして解凍しておいてくださいしてください）
+
 Input reads
 
 (ファイルは、*****　にある)
