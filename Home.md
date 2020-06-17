@@ -28,3 +28,8 @@ by Shuji Shigenobu
 主なスクリプトは、githubに収録
 
 * https://github.com/kuratanicde/20200617-nibb-omics
+
+
+## Presentation
+
+* [200617-KurataniSG-VisualizeGenome.pdf](https://drive.google.com/file/d/1-QlQTjFQH6ThkX26uTp3iBOl66rHMC6M/view?usp=sharing)
