@@ -19,3 +19,5 @@ Working
 * [[ex1-igv]]  
 * [[ex2-igv]]
 * [[ex3-jb]]
+
+* [data.tar.gz](https://drive.google.com/file/d/1-N70-ZNENOtwtq1_Otra3oaz6AWCvH0_/view?usp=sharing)
