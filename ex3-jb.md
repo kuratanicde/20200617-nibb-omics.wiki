@@ -184,3 +184,15 @@ File.open(inputf).each do |l|
   puts [target, left, right, query, score, strand].join("\t")
 end
 ```
+
+```
+ruby blast6_to_bed6.rb UP000000625.vs.GCF_000009605.tblastn.fmt6 >UP000000625.vs.GCF_000009605.tblastn.fmt6.bed
+```
+UP000000625.vs.GCF_000009605.tblastn.fmt6.bed ができた。これをjbrowse にインポート。
+
+```
+bin/flatfile-to-json.pl --bed ../UP000000625.vs.GCF_000009605.tblastn.fmt6.bed  --trackLabel Ecoli --trackType CanvasFeatures
+```
+webブラウザでアクセスして確認。
+
+
