@@ -14,6 +14,11 @@ UNIX環境。
 テスト用の簡易ウェブサーバ。ここでは、以下の短いRuby scriptを使う。
 * https://github.com/kuratanicde/20200617-nibb-omics/blob/master/webserver.rb
 
+（交換会後に補足：rubyの実行に問題がある場合は、以下のpythonのワンライナーでもウェブサーバを起動できます。）
+```
+python -m SimpleHTTPServer
+```
+
 今回、以下のAmazon AWSの仮想サーバでライブデモをやります。（情報交換会後はポートを閉じます。）
 * weedle.ngs.nibb.info
   * (以下のURLで開発を進めていく　http://weedle.ngs.nibb.info:8000/ )
