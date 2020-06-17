@@ -36,7 +36,7 @@ Pre-calculated genomic data
 
 ## IGVのインストール
 
-[[ex1_igv]] で完了してるものとする。
+[[ex1-igv]] で完了してるものとする。
 
 ## BuchneraゲノムリファレンスをIGVへインポート
 
