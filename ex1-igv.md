@@ -4,7 +4,7 @@
 
 RNA-seqライブラリは2D sample (2days dark conditionで生育させた黄色芽生え)と2D2L sample (その後さらに2days light conditionで生育させた緑化芽生え）の２種類。実際は、biological replicatesを３つとった実験であるが、ここでは練習のためにそれぞれの条件のライブラリから１つずつ、Illumina MiSeqでシーケンスしたデータを用意した。得られたFASTQフォーマットのシーケンスデータをArabidopsis thaliana TAIR10のリファレンスゲノムにHiSat2を使ってアライメントした。その結果はSAMフォーマットで出力された。さらに、samtoolsで、BAMフォーマットへ変換、座標でソート、インデクシングまで行った結果がここに用意してある。
 
-課題　アラビドプシスのsplice variant geneとして知られているAT1G02840 locusを可視化する。
+課題　Arabidopsis thaliana のRNA-seqを題材に、IGVでトランスクリプトームデータを可視化する。例として、splice variant geneとして知られているAT1G02840 locusに注目する。
 
 ## Data
 
@@ -12,7 +12,7 @@ RNA-seqライブラリは2D sample (2days dark conditionで生育させた黄色
 
 Input reads
 
-(ファイルは、*****　にある)
+(ファイルは、data/IGV_AT　にある)
 
 * 2D2L_rep1.sorted.bam
 * 2D2L_rep1.sorted.bam.bai
@@ -22,7 +22,6 @@ Input reads
 
 ## Software
 
-* (samtools)
 * IGV
 
 ## IGVのインストール
