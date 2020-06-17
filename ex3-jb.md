@@ -24,6 +24,7 @@ JBrowse開発者のHPから最新版のJBrowseソフトウェアをダウンロ�
 $ wget https://github.com/GMOD/jbrowse/releases/download/1.16.9-release/JBrowse-1.16.9.zip
 $ unzip JBrowse-1.16.9.zip
 $ mv JBrowse-1.16.9 jb1
+$ cd jb1
 $ ./setup.sh
 ```
 web server を立ち上げ、インストールが正常に行われたかどうか確認。volvoxのテストデータが表示されればOK。
