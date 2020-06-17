@@ -1,6 +1,6 @@
 # Build genome browser with JBrowse
 
-Buchnera aphidicola のゲノムブラウザをJBrowseで作成してみよう。
+共生バクテリアである　Buchnera aphidicola のゲノムブラウザをJBrowseで作成してみよう。
 
 ## References
 
