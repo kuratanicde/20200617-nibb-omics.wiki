@@ -195,4 +195,12 @@ bin/flatfile-to-json.pl --bed ../UP000000625.vs.GCF_000009605.tblastn.fmt6.bed  
 ```
 webブラウザでアクセスして確認。
 
+### bam, vcfなど
+
+bamやvcf のデータもインポートすることができます。
+詳細は、開発者documentを見てください。
+
+* https://jbrowse.org/docs/installation.html
+
+もちろんIGVの演習で使った、bam, vcfもインポート可能です。ただ、リファレンスの配列のIDが異なるので変換する必要があります。
 
